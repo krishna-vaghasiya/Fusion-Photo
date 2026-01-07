@@ -1,0 +1,692 @@
+
+@font-face {
+    font-family: SF Pro Display;
+    src: url('../sf-pro-display-font/SF-Pro-Display-Bold.ttf');
+    font-weight: bold;
+  }
+  @font-face {
+    font-family: SF Pro Display1;
+    src: url('../sf-pro-display-font/SF-Pro-Display-Light.ttf');
+    font-weight: bold;
+  }
+  *{
+    background-color: #000000;
+}
+.background1{
+    padding: 5% 0px;
+    position: relative;
+}
+    .highlighter{
+        width: 50%;
+        border: 3px;
+        border-style: dashed !important;
+        border-image-slice: 1; 
+        position: relative;
+    }
+    .borderh3{
+        color: #FFFFFF;
+        font-size: 20px;
+        display: flex;
+        justify-content: center;
+    }
+    .backgroundp{        
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 35px;
+    letter-spacing: 1px;
+    color: #FFFFFF80;
+    }
+    .background1 svg{
+        width: 100%;
+    }
+    .dot1{
+        position: absolute;
+        top: -9px;
+        left: -11px;
+        width: 4%;
+    }
+    .dot2{
+        position: absolute;
+        left: -11px;
+        top: 26px;
+        width: 4%;
+    }
+    .dot3{
+        position: absolute;
+        right: -7px;
+        top: 79%;
+        width: 4%;
+    }
+    .dot4{
+        position: absolute;
+        left: 98%;
+        top: -26%;
+        width: 4%;
+    }
+    .arrowkey{
+        position: relative;
+    }
+    .arrow{
+        position: absolute;
+        right: 0px;
+        width: 10%;
+        bottom: 142px;
+    }
+    .card-img{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        flex-direction: row;
+        padding: 30px 0px;
+     }
+     .icon1{
+        background-color: rgb(44, 42, 42);
+         padding: 17px 17px;
+         border-radius: 30px;
+         text-align: center;
+         display: flex;
+         flex-direction: column;
+         gap: 10px;
+      }
+      .icon2{
+        background-color: rgb(44, 42, 42);
+        padding: 17px 17px;
+         border-radius: 30px;
+         text-align: center;
+         display: flex;
+         flex-direction: column;
+         gap: 10px;
+      }
+      .icon3{
+        background-color: rgb(44, 42, 42);
+        padding: 17px 17px;
+         border-radius: 30px;
+         text-align: center;
+         display: flex;
+         flex-direction: column;
+         gap: 10px;
+      }
+      .icon1 h6{
+        margin: 0px !important
+      }
+      .icon2 h6{
+        margin: 0px !important
+      }
+      .icon3 h6{
+        margin: 0px !important
+      }
+      .background2{
+       padding-top: 7%;
+       padding-bottom: 15%;
+        position: relative;
+      }
+      .backgroundtitle{
+        font-family: SF Pro Display;
+        font-size: 65px;
+        font-weight: 600;
+        letter-spacing: 0em;
+        text-align: center;
+        color: #FFFFFF;
+        position: absolute;
+        top: 79px;
+        background-color: transparent;
+        z-index: 5;
+      }
+      .groupimg{
+        text-align: center;
+      }
+      .STATUS-MAKER2{
+        margin: 27% 0px;
+      }
+      .STATUS-MAKER{
+        margin: 18% 0px;
+      }
+      .STATUS-MAKERh2{
+        font-family: SF Pro Display;
+        font-size: 54px;
+        font-weight: 700;
+        color: #FFFFFF;
+        margin: 4% 0px;
+      }
+      .STATUS-MAKERh1{
+          color: #FFFFFF;
+          font-size: 20px;
+          display: flex;
+          justify-content: center;
+      }
+      .STATUS-MAKERp{
+        font-size: 24px;
+        color: #FFFFFF80;
+      }
+      .dot5{
+        position: absolute;
+        top: -9px;
+        left: -11px;
+        width: 4%;
+    }
+    .dot6{
+        position: absolute;
+        left: -11px;
+        top: 26px;
+        width: 4%;
+    }
+    .dot7{
+        position: absolute;
+        right: -7px;
+        top: 79%;
+        width: 4%;
+    }
+    .dot8{
+        position: absolute;
+        left: 98%;
+        top: -26%;
+        width: 4%;
+    }
+      .background4{
+        padding: 9% 0px;
+      }
+      .highlighter2{
+        width: 36%;
+        margin: auto;
+        border: 3px;
+        border-style: dashed !important;
+        border-image-slice: 1; 
+        position: relative;
+      }
+      .backgroundtitle2{
+        color: #FFFFFF;
+        font-size: 39px;
+        display: flex;
+        justify-content: center;
+      }
+      .dot9{
+        position: absolute;
+        top: -9px;
+        left: -11px;
+        width: 3%;
+    }
+    .dot10{
+        position: absolute;
+        left: -11px;
+        top: 54px;
+        width: 3%;
+    }
+    .dot11{
+        position: absolute;
+        right: -7px;
+        top: 79%;
+        width: 3%;
+    }
+    .dot12{
+      position: absolute;
+       left: 98%;
+       top: -21%;
+       width: 3%;
+    }
+    .backgroundheader{
+      font-family: SF Pro Display;
+      font-size: 60px;
+      font-weight: 700;
+      text-align: center;
+      color: #FFFFFF;
+      margin-top:4%;
+    }
+    span{
+      background: linear-gradient(90.82deg, #D800FF -5.82%, #FFBF39 46.02%, #67FFAB 104.27%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-family:SF Pro Display;
+      margin-bottom: 2%;
+    }
+    .amzing{
+      text-align: center;
+    width: 55%;
+    margin: auto;
+    }
+    .dot13{
+      position: absolute;
+      top: -8px;
+      left: -9px;
+      width: 3%;
+  }
+  .dot14{
+      position: absolute;
+      left: -11px;
+      top: 29px;
+      width: 3%;
+  }
+  .dot15{
+      position: absolute;
+      right: -7px;
+      top: 79%;
+      width: 3%;
+  }
+  .dot16{
+    position: absolute;
+     left: 98%;
+     top: -21%;
+     width: 3%;
+  }
+  .STATUS2-MAKERh1{
+    color: #FFFFFF;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+}
+    .background5{
+        padding: 5% 0px;
+    }
+    .background6{
+        padding: 4% 0px;
+
+    }
+    .background7{
+        padding: 6% 0px;
+    }
+    .background8{
+        padding: 6% 0px;
+    }
+    .groupbackgroundimage{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .groupmobileimage{
+
+    }
+    .footer{
+        display: flex;
+        justify-content: center;
+     }
+     .textfooter{
+        text-align: center;
+     }
+     .textfooterh1{
+        color: #FFFFFF;
+        font-size: 80px;
+        margin-bottom: 2%;
+    
+     }
+     .textfooterp{
+        color: #ffffff8f;
+        font-size: 30px;
+        width: 80%;
+        margin: auto;
+     }
+     .footerbutton{
+        display: flex;
+        justify-content: center;
+        margin-top: 2%;
+      }
+      .buttonfooter{
+        background-color:#000000;;
+        border: 1px solid white;
+        display: flex;
+        padding: 8px 18px;
+        color: #FFFFFF;  
+        font-size: 17px;
+        font-weight: bold;
+      }
+      .buttonfooter:hover{
+          color: #FFFFFF;
+      }
+      .icon{
+        margin-top: 3px;
+        margin-right: 8px;
+      }
+      a{
+        text-decoration: none !important;
+      } 
+      .fa-circle-play {
+        position: absolute;
+        right: 46%;
+        bottom: 44%;
+        font-size: 80px;
+        color: white ;
+    }
+    .fa-circle-play:hover {
+        color: #44D184;
+    }
+    .viderstatus{
+        position: relative;
+    }
+    .backgroundsticker{
+      position: relative;
+    }
+    .happysticker1{
+      position: absolute;
+      top: -20%;
+      left: 5%;
+    }
+    .happysticker2{
+      position: relative;
+    left: 48%;
+    top: 65px;
+    }
+    .happysticker3{
+      top: -46px;
+    position: absolute;
+    right: 4%;
+    }
+    .happysticker4{
+      position: relative;
+      left: 56%;
+      width: 13%;
+      top: 57px;
+    }
+    .stickerinner{
+
+    }
+    .content2{
+      font-size: 85px;
+      font-weight: 700;
+      text-align: center;
+      background: linear-gradient(90.82deg, #D800FF -5.82%, #FFBF39 46.02%, #67FFAB 104.27%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-family:SF Pro Display;
+      margin-bottom: 2%;
+    }
+    .coomingediting{
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 29px;
+      letter-spacing:1px;
+      text-align: center;
+      color: #FFFFFF80;
+      margin-top: -3%;
+    }
+    .video-player{
+      width: 100%;
+    }
+    @media screen and (max-width:830px) and (min-width:766px){
+      .nav{
+        margin: -1% 0px;
+      }
+      .highlighter{
+        width: 50%;
+        margin: auto;
+        border: 3px dashed burlywood;
+      }
+      .background7 iframe{
+        width: 100%;
+      }
+      .background1 {
+        margin: -1% 0px;
+        padding: 11% 0px !important;
+      }
+      .photo{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+      }
+      .backgroundp{
+        text-align: center;
+      }
+      .firsttext{
+        width: 100%;
+        padding-top: 10%;
+      }
+     .background2{
+      padding: 18% 0px !important;
+      margin: -1% 0px;
+     }
+     .backgroundtitle{
+      font-size: 41px;
+     }
+     .happysticker4{
+      width: 20%;
+     }
+     .group{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+     }
+     .status-sever{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+     }
+     .groupimg img{
+      width: 100%;
+     }
+     .STATUS-MAKERh2{
+      font-size: 29px;
+     }
+     .STATUS-MAKERp{
+      font-size: 20px;
+     }
+     .STATUS-MAKER .highlighter{
+      margin: 0;
+      width: 89%;
+     }
+     .background3{
+      padding: 9% 0px !important;
+      margin: -1% 0px;
+     }
+     .background4 .highlighter2{
+      width: 60%;
+     }
+     .backgroundtitle2{
+      font-size: 34px;
+     }
+     .backgroundheader{
+      font-size: 32px;
+     }
+     .various{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+     }
+     .background5{
+      margin: -1% 0px;
+     }
+     .STATUS-MAKER2 .highlighter{
+      margin: 0;
+      width: 80%;
+     }
+     .STATUS2-MAKERh1{
+      font-size: 20px;
+     }
+     .background5 .STATUS-MAKER2 .STATUS-MAKERp{
+      font-size: 18px;
+     }
+     .background6 .content2{
+      font-size: 47px;
+      margin-bottom: 5%;
+     }
+     .coomingediting{
+      margin-top: 1%;
+     }
+     .background7 .video-player{
+      width: 100%;
+     }
+     .background7{
+      margin: -1% 0px;
+     }
+     .footer img{
+      width: 16%;
+      margin-bottom: 7%;
+     }
+     .textfooterh1{
+      font-size: 54px;
+     }
+     .textfooterp{
+      font-size: 24px;
+      margin-bottom: 6%;
+      letter-spacing: 1px;
+     }
+    }
+    @media screen and (max-width:430px) and (min-width:316px){
+      .navbar .logo{
+        width: 10%;
+      }
+      .navbar .logotext{
+        width: 45%;
+      }
+      .highlighter{
+        width: 70%;
+        margin: auto;
+        border: 3px dashed burlywood;
+      }
+      .borderh3{
+        font-size: 17px;
+      }
+      .background1 svg{
+        width: 100%;
+        margin: -48px 0px;
+      }
+      .backgroundp{
+        text-align: center;
+        font-size: 17px;
+        margin-bottom: 7%;
+      }
+      .background1{
+        margin: -1% 0px;
+        padding: 10% 0px;
+      }
+      .background2{
+        padding-top: 17%;
+        padding-bottom: 25%;
+        position: relative;
+        margin: -1% 0px;
+      }
+      .background2 .backgroundtitle{
+        font-size: 25px;
+      }
+      .happysticker4{
+        width: 25%;
+      }
+      .stickersize{
+        width: 20%;
+      }
+      .happysticker1{
+        position: absolute;
+        top: -16%;
+        left: 5%;
+      }
+      .happysticker2{
+        position: relative;
+        left: 38%;
+        top: 43px;
+      }
+      .happysticker3{
+        top: -30px;
+        position: absolute;
+        right: 6%;
+      }
+      .background3 .STATUS-MAKER .highlighter{
+        width: 70%;
+      }
+      .background3 .STATUS-MAKER .highlighter .STATUS-MAKERh1{
+        font-size:15px;
+      }
+      .STATUS-MAKERh2{
+        text-align: center;
+        font-size: 32px;
+        margin: 7% 0px;
+      }
+      .STATUS-MAKERp{
+        font-size: 20px;
+        text-align: center;
+      }
+      .background4 .highlighter2{
+        width: 58%;
+      }
+      .background4 .highlighter2 .backgroundtitle2{
+        font-size: 17px;
+
+      }
+      .dot9{
+        position: absolute;
+        top: -7px;
+        left: -8px;
+      }
+      .dot10{
+        position: absolute;
+        left: -8px;
+        top: 30px;
+      }
+      .dot12{
+        position: absolute;
+        left: 99%;
+        top: -19%;
+      }
+      .dot11{
+        position: absolute;
+        right: -6px;
+        top: 83%;
+      }
+      .backgroundheader{
+        font-size: 16px;
+      }
+      .background5{
+        margin: -1% 0px;
+      }
+      .background5 .STATUS-MAKER2 .highlighter{
+        width: 71%;
+      }
+      .background5 .STATUS-MAKER2 .highlighter .STATUS2-MAKERh1{
+        font-size: 19px;
+      }
+      .dot13{
+        position: absolute;
+        top: -6px;
+        left: -7px;
+        width: 4%;
+      }
+      .dot14{
+        position: absolute;
+        left: -7px;
+        top: 28px;
+        width: 4%;
+      }
+      .dot15{
+        position: absolute;
+        right: -7px;
+        top: 83%;
+        width: 4%;
+      }
+      .dot16{ 
+        position: absolute;
+        left: 99%;
+        top: -21%;
+        width: 4%;
+       }
+       .STATUS-MAKER2{
+        margin: 18% 0px;
+       }
+       .content2{
+        font-size: 37px;
+        margin-bottom: 10%;
+       }
+       .background6 .groupmobileimage .groupbackgroundimage img{
+        width: 88%;
+       }
+       .coomingediting{
+        font-size: 16px;
+       }
+       .background6{
+        margin: -1% 0px;
+       }
+       .background7{
+        padding: 6% 0px;
+        margin: -1% 0px;
+       }
+       .background8{
+        padding: 15% 0px;
+       }
+       .background8 .footer img{
+        width: 23%;
+       } 
+       .textfooterh1{
+        font-size: 43px;
+        margin-bottom:4%;
+        margin-top: 2%;
+       }
+       .textfooterp{
+        font-size: 15px;
+        margin-bottom: 4%;
+       }
+    }
